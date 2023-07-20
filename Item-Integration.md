@@ -26,6 +26,6 @@ Connected items will have a custom 'Use:' text added to their tooltip, based on 
 
 ## ArcTag Examples:
 * .forge item set desc 14017550 This stone glimmers like the night sky. Right-Click to Toggle it's Effects! <arc_macro:ARC.TOGAURA(291362)>
-On use, this will toggle aura 291362 on your character. Note this is using the ARC.API as well to easily implement toggling the aura without scripting it yourself.
+  * On use, this will toggle aura 291362 on your character. Note this is using the ARC.API as well to easily implement toggling the aura without scripting it yourself.
 * .forge item set desc 14017550 Right-Click to crush the stone and absorb the power inside. <arc_cmd_del:cast 277098>
-This will cast the spell 277098, then delete the item from your inventory.
+  * This will cast the spell 277098, then delete the item from your inventory.
