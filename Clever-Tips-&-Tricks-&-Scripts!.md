@@ -1,0 +1,10 @@
+### To make an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses:
+Delay - Action - Input
+* Delay: 0
+* Action: Macro Script
+* Input: `ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)`
+
+* Delay: 0.1
+* Action: Macro Script
+* Input: `if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), SCForgePhaseCastPopup.button.index) end`
+
