@@ -2,8 +2,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 
 
 ***
----
-___
+
 ### Self Deleting Spark (On Use, Optional Number of Uses):
 This will set-up an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses.
 
