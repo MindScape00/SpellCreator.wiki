@@ -1,3 +1,7 @@
+## Below are some clever tips, tricks, and scripts to help you elevate your Arcanum usage!
+
+
+***
 ### Self Deleting Spark (On Use, Optional Number of Uses):
 This will set-up an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses.
 
@@ -21,3 +25,6 @@ The actions to create this - All of these are done in the ArcSpell being used by
 > > * Delay: 0.1
 > > * Action: Macro Script
 > > * Input: `if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), SCForgePhaseCastPopup.button.index) end`
+
+***
+
