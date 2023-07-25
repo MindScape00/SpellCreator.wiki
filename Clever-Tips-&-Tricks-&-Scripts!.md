@@ -7,7 +7,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 This will set-up an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses.
 
 Benefits: 
-* Dynamic, you do not need to change anything except if you want to change the number of uses a spark has. In this example, we set the usage limit to 3 (Set in Action to, the `== 3` part). 
+* Dynamic, you do not need to change anything except if you want to change the number of uses a spark has. In this example, we set the usage limit to 3 (Set in Action to, the `== 3` part). Change the usage limit to 1 to make it single-use, obvs.
 
 Limitations: 
 * Can only be called when the Spark is visible & active. 
