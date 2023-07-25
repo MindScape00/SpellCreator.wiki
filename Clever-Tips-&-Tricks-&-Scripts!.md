@@ -1,4 +1,9 @@
-### To make an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses:
+### Self Deleting Spark (On Use, Optional Number of Uses):
+This will set-up an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses.
+
+Benefits: Dynamic, you do not need to change anything except if you want to change the number of uses a spark has. In this example, we set the usage limit to 3 (Set in Action to, the `== 3` part). 
+Limitations: Can only be called when the Spark is visible & active. Does not track uses across multiple players / people. Only individual people. The spark will be deleted for Everyone.
+
 * Action 1
 > * Delay: 0
 > * Action: Macro Script
