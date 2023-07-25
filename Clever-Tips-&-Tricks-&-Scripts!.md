@@ -10,6 +10,7 @@ Benefits:
 * Dynamic, you do not need to change anything except if you want to change the number of uses a spark has. In this example, we set the usage limit to 3 (Set in Action to, the `== 3` part). Change the usage limit to 1 to make it single-use, obvs.
 
 Limitations: 
+* Only a Phase Member or higher can actually delete the Spark, so y'know - this doesn't work for phase guests.
 * Can only be called when the Spark is visible & active. 
 * Does not track uses across multiple players / people, only individual people.
 * The spark will however be deleted for everyone.
