@@ -9,6 +9,9 @@ Limitations:
 * Does not track uses across multiple players / people, only individual people.
 * The spark will however be deleted for everyone.
 
+
+The actions to create this - All of these are done in the ArcSpell being used by the Spark, not on the actual Spark itself.
+
 * Action 1
 > * Delay: 0
 > * Action: Macro Script
