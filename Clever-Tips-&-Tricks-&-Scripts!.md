@@ -12,12 +12,12 @@ Limitations:
 
 The actions to create this - All of these are done in the ArcSpell being used by the Spark, not on the actual Spark itself.
 
-* Action 1
-> * Delay: 0
-> * Action: Macro Script
-> * Input: `ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)`
+> * Action 1
+> > * Delay: 0
+> > * Action: Macro Script
+> > * Input: `ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)`
 
-* Action 2
-> * Delay: 0.1
-> * Action: Macro Script
-> * Input: `if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), SCForgePhaseCastPopup.button.index) end`
+> * Action 2
+> > * Delay: 0.1
+> > * Action: Macro Script
+> > * Input: `if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), SCForgePhaseCastPopup.button.index) end`
