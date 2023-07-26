@@ -5,7 +5,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 This will set up a Spark using Requirements, and an ArcSpell to toggle that requirement, so that the Spark is single or limited-use for each person.
 
 Benefits:
-* Dynamic! You don't need to change anything, unless you want to change the number of uses a spark has. In this example, we've set the usage limit to 1.
+* Dynamic! You don't need to change anything, unless you want to change the number of uses a spark has. In this example, we've set the usage limit to 1. You can adjust this in the Spark Requirement script (in this example, the `>= 1` where 1 is the number of charges/uses).
 * Works for everyone, even if they're not a phase member+
 
 Limitations:
@@ -27,7 +27,7 @@ The Actions to include in the ArcSpell used by the Spark:
 This will set-up an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses.
 
 Benefits: 
-* Dynamic, you do not need to change anything except if you want to change the number of uses a spark has. In this example, we set the usage limit to 3 (Set in Action to, the `== 3` part). Change the usage limit to 1 to make it single-use, obvs.
+* Dynamic, you do not need to change anything except if you want to change the number of uses a spark has. In this example, we set the usage limit to 3 (Set in Action, the `== 3` part). Change the usage limit to 1 to make it single-use, obvs.
 
 Limitations: 
 * Only a Phase Member or higher can actually delete the Spark, so y'know - this doesn't work for phase guests.
