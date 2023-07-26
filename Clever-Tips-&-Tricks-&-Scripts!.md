@@ -1,5 +1,25 @@
 Below are some clever tips, tricks, and scripts to help you elevate your Arcanum usage!
 
+***
+### Single/Limited-Use Sparks (Per Person)
+This will set up a Spark using Requirements, and an ArcSpell to toggle that requirement, so that the Spark is single or limited-use for each person.
+
+Benefits:
+* Dynamic! You don't need to change anything, unless you want to change the number of uses a spark has. In this example, we've set the usage limit to 1.
+* Works for everyone, even if they're not a phase member+
+
+Limitations:
+* Only tracked across individual players.
+* Only hidden for a person after they use the number of uses.
+* Can only be called when the Spark is visible & active (but that shouldn't be any issue).
+
+The Spark Requirement Script:
+> `if tonumber(ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))) >= 1 then return true else return false end`
+
+The Actions to include in the ArcSpell used by the Spark:
+> * Action: Macro Script
+> * Input: `ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)`
+
 
 ***
 
