@@ -71,5 +71,6 @@ ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), AR
 if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), SCForgePhaseCastPopup.button.index) end
 ```
 </details>
+
 ***
 
