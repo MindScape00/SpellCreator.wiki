@@ -1,7 +1,7 @@
 Below are some clever tips, tricks, and scripts to help you elevate your Arcanum usage!
 
 # Table of Contents
-1. [Single/Limited Use Sparks](#Single/Limited-Use-Sparks-(Per-Person))
+1. [Single/Limited Use Sparks](#singlelimited-use-sparks-per-person)
 
 ***
 ## Single/Limited-Use Sparks (Per Person)
