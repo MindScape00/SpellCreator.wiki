@@ -25,7 +25,10 @@ if tonumber(ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdD
 
 The Actions to include in the ArcSpell used by the Spark:
 > * Action: Macro Script
-> * Input: `ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)`
+> * Input: 
+```lua
+ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)
+```
 
 
 ***
