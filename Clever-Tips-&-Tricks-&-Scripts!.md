@@ -1,7 +1,7 @@
 Below are some clever tips, tricks, and scripts to help you elevate your Arcanum usage!
 
 ***
-### Single/Limited-Use Sparks (Per Person)
+## Single/Limited-Use Sparks (Per Person)
 This will set up a Spark using Requirements, and an ArcSpell to toggle that requirement, so that the Spark is single or limited-use for each person.
 
 Benefits:
@@ -23,7 +23,7 @@ The Actions to include in the ArcSpell used by the Spark:
 
 ***
 
-### Self Deleting Spark (On Use, Optional Number of Uses):
+## Self Deleting Spark (On Use, Optional Number of Uses):
 This will set-up an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses.
 
 Benefits: 
