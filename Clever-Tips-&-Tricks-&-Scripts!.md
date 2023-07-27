@@ -2,6 +2,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 
 # Table of Contents
 1. [Single/Limited Use Sparks](#singlelimited-use-sparks-per-person)
+2. [Self-Deleting Sparks](#self-deleting-spark-on-use-optional-number-of-uses)
 
 ***
 ## Single/Limited-Use Sparks (Per Person)
