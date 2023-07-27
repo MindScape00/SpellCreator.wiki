@@ -18,7 +18,8 @@ Limitations:
 * Can only be called when the Spark is visible & active (but that shouldn't be any issue).
 
 The Spark Requirement Script:
-> ```lua
+
+```lua
 if tonumber(ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))) >= 1 then return true else return false end
 ```
 
