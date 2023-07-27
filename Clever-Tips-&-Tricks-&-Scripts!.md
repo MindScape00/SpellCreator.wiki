@@ -8,6 +8,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 <details>
 
 <summary>Single/Limited-Use Sparks</summary>
+
 ## Single/Limited-Use Sparks (Per Person)
 This will set up a Spark using Requirements, and an ArcSpell to toggle that requirement, so that the Spark is single or limited-use for each person.
 
