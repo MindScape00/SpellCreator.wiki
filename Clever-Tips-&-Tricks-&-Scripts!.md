@@ -36,6 +36,9 @@ ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), AR
 </details>
 
 ***
+<details>
+
+<summary>Self Deleting Spark</summary>
 
 # Self Deleting Spark (On Use, Optional Number of Uses):
 This will set-up an ArcSpell that can track the Spark that is using it & delete the Spark after a certain number of uses.
@@ -67,6 +70,6 @@ ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), AR
 ```lua
 if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), SCForgePhaseCastPopup.button.index) end
 ```
-
+</details>
 ***
 
