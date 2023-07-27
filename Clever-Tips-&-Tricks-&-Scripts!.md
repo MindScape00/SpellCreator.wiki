@@ -5,6 +5,9 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 2. [Self-Deleting Sparks](#self-deleting-spark-on-use-optional-number-of-uses)
 
 ***
+<details>
+
+<summary>Single/Limited-Use Sparks</summary>
 ## Single/Limited-Use Sparks (Per Person)
 This will set up a Spark using Requirements, and an ArcSpell to toggle that requirement, so that the Spark is single or limited-use for each person.
 
@@ -29,7 +32,7 @@ The Actions to include in the ArcSpell used by the Spark:
 ```lua
 ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)
 ```
-
+</details>
 
 ***
 
