@@ -18,7 +18,9 @@ Limitations:
 * Can only be called when the Spark is visible & active (but that shouldn't be any issue).
 
 The Spark Requirement Script:
-> `if tonumber(ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))) >= 1 then return true else return false end`
+> ```lua
+if tonumber(ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))) >= 1 then return true else return false end
+```
 
 The Actions to include in the ArcSpell used by the Spark:
 > * Action: Macro Script
