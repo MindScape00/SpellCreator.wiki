@@ -82,6 +82,8 @@ if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))
 # Spawn Object with Randomization:
 This Macro Script can be used to spawn a Gob with random additional parameters. For example, a random scale, or a randomized rotation.
 
+Adjust the #low & #high to replace them with the numbers you want.
+
 Note it will only use integers (whole numbers) by default.  To get decimals you need to factor low and high to add the decimal places in hundreds and then divide by that. For example, if you wanted the scale between 1 and 2, up to 2 decimal places, you'd adjust the random like so: `random(100,200)/100`
 
 ```lua
