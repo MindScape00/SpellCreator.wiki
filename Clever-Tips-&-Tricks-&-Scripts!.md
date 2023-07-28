@@ -3,6 +3,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 # Table of Contents
 1. [Single/Limited Use Sparks](#singlelimited-use-sparks-per-person)
 2. [Self-Deleting Sparks](#self-deleting-spark-on-use-optional-number-of-uses)
+3. [Spawn Object with Randomization](#spawn-object-with-randomization)
 
 ***
 <details>
@@ -74,3 +75,18 @@ if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))
 
 ***
 
+<details>
+
+<summary>Spawn Object with Randomization (i.e., random scale / rotation)</summary>
+
+# Spawn Object with Randomization:
+This Macro Script can be used to spawn a Gob with random additional parameters. For example, a random scale, or a randomized rotation.
+
+Note it will only use integers (whole numbers) by default.  To get decimals you need to factor low and high to add the decimal places in hundreds and then divide by that. For example, if you wanted the scale between 1 and 2, up to 2 decimal places, you'd adjust the random like so: `random(100,200)/100`
+
+```lua
+/run ARC:CMD("go spawn 123456 pitch " .. random(#low,#high) .. " roll " .. random(#low,#high) .. " scale " .. random(#low,#high))
+```
+</details>
+
+***
