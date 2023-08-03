@@ -4,6 +4,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 1. [Single/Limited Use Sparks](#singlelimited-use-sparks-per-person)
 2. [Self-Deleting Sparks](#self-deleting-spark-on-use-optional-number-of-uses)
 3. [Spawn Object with Randomization](#spawn-object-with-randomization)
+4. [Adding Item Requirements to an ArcSpell](#item-requirements)
 
 ***
 <details>
@@ -89,6 +90,26 @@ Note it will only use integers (whole numbers) by default.  To get decimals you 
 ```lua
 /run ARC:CMD("go spawn 123456 pitch " .. random(#low,#high) .. " roll " .. random(#low,#high) .. " scale " .. random(#low,#high))
 ```
+</details>
+
+***
+
+<details>
+
+<summary>Adding Item Requirements to an ArcSpell</summary>
+
+# Adding Item Requirements to an ArcSpell:
+
+You can add an item requirement to an ArcSpell by using a conditional 'Stop This ArcSpell (If)' action. This action takes a script as input and allows you to stop the ArcSpell if the conditions are met. Using inverse logic, we can test if they have all the items, allow the spell to continue, otherwise stop the spell, with an optional message on their screen that it failed for not having the required items. 
+
+Make the first action a "Stop This ArcSpell (If)" with a delay of 0, and set the input script as...
+
+```lua
+if (GetItemCount(itemID1) >= #numberRequired and GetItemCount(itemID2) >= #numberRequired) then return false; else ARC.XAPI.UI.errorMessage("You don't have the required items to do this."); return true; end
+```
+- Make sure to add in your item ID's and the number of each you need to craft. If you need more than two items, just add another "and GetItemCount(itemID) >= #numberRequired" after the last one in the script above [ but before that last closing parenthesis, ), after the numberRequired ].
+- All actions after this need to be with a delay longer than 0. For example, if your only other action is an "Add Item" action - you should set that with a delay of 0.01 or more. This ensures that it does not trigger before the Stop This ArcSpell test.
+
 </details>
 
 ***
