@@ -123,12 +123,18 @@ if (GetItemCount(itemID1) >= #numberRequired and GetItemCount(itemID2) >= #numbe
 Creating a Phase Checkpoint System can actually be done pretty easily in Arcanum, using ArcVars & clever setup of Phase Tele's.
 To create a basic version, you can do the following:
 
+1. Creating the 'Claim Checkpoint' Spells:
+1. Create a new ArcSpell with a "ARC.API -> Set Phase Variable" action, delay 0, with the following input: `PhaseCheckpoint | 1`
+2. That's it. Repeat but change the input to `PhaseCheckpoint | 2` for the 2nd checkpoint, and so on, increasing the number for each checkpoint. 
+3. If you have another ArcSpell already at your checkpoints, this action can be embedded with any kind of delay you want. 
+
+2. Creating the Recall/Return to last Checkpoint ArcSpell:
 1. Make the first action a "Stop This ArcSpell (If)" with a delay of 0, and set the input script as...
 
 ```lua
 if ARC.PHASE:GET("PhaseCheckpoint") == nil then ARC.XAPI.UI.raidWarning("You haven't unlocked a checkpoint yet.", 1, 0, 0); return true end
 ```
-- You can adjust the variable name if you want, but the generic PhaseCheckpoint is sufficient (Phase ArcVars are stored per-phase anyways, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase). 
+- You can adjust the variable name if you want, but the generic PhaseCheckpoint is sufficient (Phase ArcVars are stored per-phase anyways, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase). If you adjust this, you'll need to adjust it in the Claim Checkpoint spell/script also.
 - Feel free to adjust the raidWarning message, or remove/change it as you see fit. Other options include `ARC.XAPI.UI.errorMessage`, or just a simple `print`. 
 
 2. Make the 2nd action a Macro Script with a delay of 0.1, and set the input as...
