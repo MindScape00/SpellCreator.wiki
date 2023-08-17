@@ -149,7 +149,7 @@ To create a basic version, you can do the following:
       - This action must have a longer delay than the Stop This ArcSpell (If) to ensure it does not trigger before the stop.
 
    3. Create Phase tele's at each checkpoint location you'd like the checkpoint to teleport them to, and name them as `checkpoint1`, `checkpoint2`, etc.
-      - Feel free to adjust the naming here as well to be more obscure if you need, but you'll still want to keep using the **SAME NAME** for all checkpoints, with just the 1, 2, 3 etc at the end to ensure the automated system works, otherwise you'd need to do a lot more coding / scripting to test & teleport to locations. 
+      - Feel free to adjust the naming here as well to be more obscure if you need, but you'll still want to keep using the **SAME NAME** for all checkpoints, with just the 1, 2, 3, etc changed at the end, to ensure the automated system works, otherwise you'd need to do a lot more coding / scripting to test & teleport to locations. 
         - While this means it's not as easy to name them more specific / descriptive names, you can always place two tele's, one for the checkpoint and one for yourself / officers with a more specific name.
 
 </details>
