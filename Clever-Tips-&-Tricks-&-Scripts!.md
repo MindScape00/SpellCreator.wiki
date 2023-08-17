@@ -113,3 +113,34 @@ if (GetItemCount(itemID1) >= #numberRequired and GetItemCount(itemID2) >= #numbe
 </details>
 
 ***
+
+<details>
+
+<summary>Phase Checkpoint System</summary>
+
+# Phase Checkpoint System:
+
+Creating a Phase Checkpoint System can actually be done pretty easily in Arcanum, using ArcVars & clever setup of Phase Tele's.
+To create a basic version, you can do the following:
+
+1. Make the first action a "Stop This ArcSpell (If)" with a delay of 0, and set the input script as...
+
+```lua
+if ARC.PHASE:GET("PhaseCheckpoint") == nil then ARC.XAPI.UI.raidWarning("You haven't unlocked a checkpoint yet.", 1, 0, 0); return true end
+```
+- You can adjust the variable name if you want, but the generic PhaseCheckpoint is sufficient (Phase ArcVars are stored per-phase anyways, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase). 
+- Feel free to adjust the raidWarning message, or remove/change it as you see fit. Other options include `ARC.XAPI.UI.errorMessage`, or just a simple `print`. 
+
+2. Make the 2nd action a Macro Script with a delay of 0.1, and set the input as...
+
+```lua
+ ARC:CMD(".ph tele checkpoint" .. ARC.PHASE:GET("PhaseCheckpoint"))
+```
+- This action must have a longer delay than the Stop This ArcSpell (If) to ensure it does not trigger before the stop.
+
+3. Create Phase tele's at each checkpoint location you'd like the checkpoint to teleport them to, and name them as "checkpoint1", "checkpoint2", etc.
+- Feel free to adjust the naming here, but you'll still want to keep using the SAME NAME for all checkpoints, with just the 1, 2, 3 etc at the end to ensure the automated system works, otherwise you'd need to do a lot more coding / scripting to test & teleport to locations. While this means it's not as easy to name them more specific / descriptive names, you can always place two tele's, one for the checkpoint and one for yourself / officers with a more specific name.
+
+</details>
+
+***
