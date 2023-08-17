@@ -136,7 +136,7 @@ To create a basic version, you can do the following:
       if ARC.PHASE:GET("PhaseCheckpoint") == nil then ARC.XAPI.UI.raidWarning("You haven't unlocked a checkpoint yet.", 1, 0, 0); return true end
       ```
 
-      - You can adjust the variable name if you want, but the generic PhaseCheckpoint is sufficient (Phase ArcVars are stored per-phase anyways, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase). If you adjust this, you'll need to adjust it in the Claim Checkpoint spell/script also.
+      - You can adjust the variable name if you want, but the generic PhaseCheckpoint is sufficient (Phase ArcVars are stored per-phase & per-player anyways, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase, and each player keeps their own PhaseCheckpoint data). If you adjust this, you'll need to adjust it in the Claim Checkpoint spell/script also.
       - Feel free to adjust the raidWarning message, or remove/change it as you see fit. Other options include `ARC.XAPI.UI.errorMessage`, or just a simple `print`. 
 
    2. Make the 2nd action a Macro Script with a delay of 0.1, and set the input as...
