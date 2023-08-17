@@ -5,6 +5,7 @@ Below are some clever tips, tricks, and scripts to help you elevate your Arcanum
 2. [Self-Deleting Sparks](#self-deleting-spark-on-use-optional-number-of-uses)
 3. [Spawn Object with Randomization](#spawn-object-with-randomization)
 4. [Adding Item Requirements to an ArcSpell](#adding-item-requirements-to-an-arcspell)
+5. [Phase Checkpoint System](#phase-checkpoint-system)
 
 ***
 <details>
