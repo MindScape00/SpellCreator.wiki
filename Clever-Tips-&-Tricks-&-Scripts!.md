@@ -134,6 +134,7 @@ To create a basic version, you can do the following:
 ```lua
 if ARC.PHASE:GET("PhaseCheckpoint") == nil then ARC.XAPI.UI.raidWarning("You haven't unlocked a checkpoint yet.", 1, 0, 0); return true end
 ```
+
       - You can adjust the variable name if you want, but the generic PhaseCheckpoint is sufficient (Phase ArcVars are stored per-phase anyways, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase). If you adjust this, you'll need to adjust it in the Claim Checkpoint spell/script also.
       - Feel free to adjust the raidWarning message, or remove/change it as you see fit. Other options include `ARC.XAPI.UI.errorMessage`, or just a simple `print`. 
 
@@ -142,9 +143,10 @@ if ARC.PHASE:GET("PhaseCheckpoint") == nil then ARC.XAPI.UI.raidWarning("You hav
 ```lua
  ARC:CMD(".ph tele checkpoint" .. ARC.PHASE:GET("PhaseCheckpoint"))
 ```
+
       - This action must have a longer delay than the Stop This ArcSpell (If) to ensure it does not trigger before the stop.
 
-   3. Create Phase tele's at each checkpoint location you'd like the checkpoint to teleport them to, and name them as "checkpoint1", "checkpoint2", etc.
+   3. Create Phase tele's at each checkpoint location you'd like the checkpoint to teleport them to, and name them as `checkpoint1`, `checkpoint2`, etc.
       - Feel free to adjust the naming here, but you'll still want to keep using the SAME NAME for all checkpoints, with just the 1, 2, 3 etc at the end to ensure the automated system works, otherwise you'd need to do a lot more coding / scripting to test & teleport to locations. While this means it's not as easy to name them more specific / descriptive names, you can always place two tele's, one for the checkpoint and one for yourself / officers with a more specific name.
 
 </details>
