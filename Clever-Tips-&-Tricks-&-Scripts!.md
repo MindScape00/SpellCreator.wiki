@@ -127,7 +127,9 @@ To create a basic version, you can do the following:
 1. Creating the 'Claim Checkpoint' Spells:
    1. Create a new ArcSpell with a "ARC.API -> Set Phase Variable" action, delay 0, with the following input: `PhaseCheckpoint | 1`
    2. That's it. Repeat but change the input to `PhaseCheckpoint | 2` for the 2nd checkpoint, and so on, increasing the number for each checkpoint. 
-   3. If you have another ArcSpell already at your checkpoints, this action can be embedded with any kind of delay you want. 
+   3. Feel free to adjust the name of the variable if you want to make it more obscure and harder for people to guess and 'cheat' their checkpoint by setting it themselves. If you do, make sure to adjust below everywhere it is named as 'PhaseCheckpoint' also.
+      - Reminder: Phase ArcVars are stored per-phase & per-player, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase, and each player keeps their own PhaseCheckpoint data. This means you do not need to worry about conflicting names with other phases/players at all.
+   4. If you have another ArcSpell already at your checkpoints, this action can be embedded with any kind of delay you want. 
 
 2. Creating the Recall/Return to last Checkpoint ArcSpell:
    1. Make the first action a "Stop This ArcSpell (If)" with a delay of 0, and set the input script as...
@@ -136,7 +138,6 @@ To create a basic version, you can do the following:
       if ARC.PHASE:GET("PhaseCheckpoint") == nil then ARC.XAPI.UI.raidWarning("You haven't unlocked a checkpoint yet.", 1, 0, 0); return true end
       ```
 
-      - You can adjust the variable name if you want, but the generic PhaseCheckpoint is sufficient (Phase ArcVars are stored per-phase & per-player anyways, so PhaseCheckpoint in your phase is not the same as PhaseCheckpoint in another phase, and each player keeps their own PhaseCheckpoint data). If you adjust this, you'll need to adjust it in the Claim Checkpoint spell/script also.
       - Feel free to adjust the raidWarning message, or remove/change it as you see fit. Other options include `ARC.XAPI.UI.errorMessage`, or just a simple `print`. 
 
    2. Make the 2nd action a Macro Script with a delay of 0.1, and set the input as...
@@ -148,7 +149,8 @@ To create a basic version, you can do the following:
       - This action must have a longer delay than the Stop This ArcSpell (If) to ensure it does not trigger before the stop.
 
    3. Create Phase tele's at each checkpoint location you'd like the checkpoint to teleport them to, and name them as `checkpoint1`, `checkpoint2`, etc.
-      - Feel free to adjust the naming here, but you'll still want to keep using the SAME NAME for all checkpoints, with just the 1, 2, 3 etc at the end to ensure the automated system works, otherwise you'd need to do a lot more coding / scripting to test & teleport to locations. While this means it's not as easy to name them more specific / descriptive names, you can always place two tele's, one for the checkpoint and one for yourself / officers with a more specific name.
+      - Feel free to adjust the naming here as well to be more obscure if you need, but you'll still want to keep using the **SAME NAME** for all checkpoints, with just the 1, 2, 3 etc at the end to ensure the automated system works, otherwise you'd need to do a lot more coding / scripting to test & teleport to locations. 
+        - While this means it's not as easy to name them more specific / descriptive names, you can always place two tele's, one for the checkpoint and one for yourself / officers with a more specific name.
 
 </details>
 
