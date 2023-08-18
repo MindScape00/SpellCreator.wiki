@@ -134,7 +134,8 @@ Takes a pool of random, weighted arguments, and returns one randomly, based on t
 | Arg Pool | table/array | An array style table containing the Args and their weights as sub-arrays. |
 
 #### ArgPool Structure
-Each ArgPool Item should contain another table with the number for weighting at position 1, and the return value at position 2.
+Each ArgPool Item should contain another table with the number for weighting at position 1, and the return value at position 2. 
+> `{weight, returnVal}`
 
 #### Example
 `print("My favorite fruit is", ARC:RANDW({{1,"Apple"},{5,"Banana"},{1,"Cherry"}}))`
