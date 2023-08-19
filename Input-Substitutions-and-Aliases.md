@@ -7,8 +7,9 @@ Example: `%t the %tg %tr %tc` to print out your target's name, gender, race, and
 #### Substitution Order
 It should be noted that substitutions are performed in the following order:
 1. Substitution Tokens
-2. ArcSpell Aliases (these are technically just translations to simplify them into ArcSpell Inputs).
-3. ArcSpell Inputs
+2. Script Substitutions
+3. ArcSpell Aliases (these are technically just translations to simplify them into ArcSpell Inputs).
+4. ArcSpell Inputs
 
 ## Substitution Tokens
 ### Direct Substitutions
@@ -84,6 +85,6 @@ These are inputs & aliases provided by Arcanum for extended dynamic variables. S
 * `%{script}` - Runs the given script and replaces the input with the script results, or blank if nothing is returned from the script. Replace 'script' with your actual script - 
   * NOTES: 
     * This is limited and cannot use another `}` in your script or else it will terminate early and error. 
-    * This runs IMMEDIATELY, not when the action itself fires. If you want to delay, you'll need to use a proper Macro Script action.
+    * This is evaluated / runs IMMEDIATELY, not when the action itself fires on delay. If you want to delay, you'll need to use a proper Macro Script action.
     * You can use this to get data from any other WoW API and add the return from it into your input. 
   * Example: `%{return %th - 15}` to dynamically get the target's health, minus 15.
