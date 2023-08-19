@@ -3,6 +3,13 @@ These allow you to create dynamic inputs in Arcanum using blizz-like Chat Substi
 
 Example: `%t the %tg %tr %tc` to print out your target's name, gender, race, and class (i.e., `Ananyria the Female Void Elf Mage`)
 
+
+#### Substitution Order
+It should be noted that substitutions are performed in the following order:
+1. Substitution Tokens
+2. ArcSpell Aliases (these are technically just translations to simplify them into ArcSpell Inputs).
+3. ArcSpell Inputs
+
 ## Substitution Tokens
 ### Direct Substitutions
 * `%n` - Your name
