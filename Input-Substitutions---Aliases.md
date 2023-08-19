@@ -57,3 +57,14 @@ These allow you to modify the formatting of the final text of the substitution. 
 * upper - Converts the string to all UPPERCASE
 
 Example: `%zlower` in Dranosh Valley would give you `dranosh valley`
+
+# ArcSpell Inputs & Aliases
+These are inputs & aliases provided by Arcanum for extended dynamic variables. Similar to the tokens above, these are direct replacements.
+#### General
+* @input#@ - Substitutes in the value from the ArcSpell's inputs. Replace the # with any number to coincide with the input variable. Inputs can be passed using ARC:CAST/ARC.PHASE:CAST, or using Sparks.
+
+#### Items (From Item Integration / On Use)
+* @itemID@ - The ID of the item used to cast the spell.
+* @itemName@ - The name of the item.
+* @itemLink@ - The click-able chat-link of the item.
+* @itemIcon@ - The inventory icon of the item.
