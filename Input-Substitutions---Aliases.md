@@ -1,0 +1,54 @@
+# Input Substitutions (aka: %t and such, but way more extended).
+These allow you to create dynamic inputs in Arcanum using blizz-like Chat Substitution tags. Most of these tags work exactly like Macro-Talk, a retail AddOn that expands the Chat Substitution tags also. 
+
+Example: `%t the %tg %tr %tc` to print out your target's name, gender, race, and class (i.e., `Ananyria the Female Void Elf Mage`)
+
+## Available Tags
+### Direct Substituions
+* %n - Your name
+* %z - Your current zone
+* %sz - Your current sub-zone (or zone if no sub-zone)
+* %loc - Your map coordinates
+* %lt - Local time
+* %rt - Realm time
+
+### Unit Substitutions
+* %t - Name of your target
+* %f - Name of your focus
+* %m - Name of mouseover unit
+* %p - Name of your pet
+* %tt - Name of your target's target
+
+#### Unit Substitution Suffixes
+You can suffix those with one of the following to return other pieces of data about the unit :
+* l - Level
+* c - Class
+* cl - Unit classification (not localized)
+* g - Gender
+* gl - Gender, lowercase
+* gb - Gender (blank if no gender)
+* gbl - Gender (blank if no gender), lowercase
+* r - Race
+* rb - Race (blank if no race)
+* gu - Guild
+* gub - Guild (blank if no guild)
+* rm - Realm (works with other realms, in a dungeon for instance)
+* h - Health
+* hm - Max Health
+* ha - Health out of Max Health (XX/XX)
+* hp - Health percentage (XX%)
+* pw - Power - Depending on the unit power, can be mana, focus, energy and so on
+* pwm - Max Power
+* pwa - Power out of Max Power (XX/XX)
+* pwb - Power (blank if no power) (XX/XX)
+* pwp - Power percentage
+* pwpb - Power percentage (blank if no mana)
+* pwt - Power Type (Mana, Focus, Energy, Rage, etc)
+* pwtb - Power Type (Mana, Focus, Energy, Rage, etc) (blank if no power)
+* ic - Raid icon
+* icb - Raid icon (blank if no icon)
+* gn - Raid group number - Only if target is in the same raid as you, or you are in a raid
+* gnb - Raid group number (blank if no raid group)
+* nt - Name with title
+* ut - Title
+* utb - Title (blank if no title)
