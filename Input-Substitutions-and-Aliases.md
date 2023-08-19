@@ -1,10 +1,10 @@
 # Input Substitutions (aka: %t and such, but way more extended).
-These allow you to create dynamic inputs in Arcanum using blizz-like Chat Substitution tokens. Most of these tokens work exactly like Macro-Talk, a retail AddOn that expands the Chat Substitution system as well. Like-wise, Substitutions are prioritized by the length of the code; longer codes are processed first. This means that %tl will be processed before %t. The codes are case-insensitive so %Tl is equivalent to %tL.
+These allow you to create dynamic inputs in Arcanum using blizz-like Chat Substitution tokens. Most of these tokens work exactly like Macro-Talk, a retail AddOn that expands the Chat Substitution system as well. Like-wise, Substitution Tokens are prioritized by the length of the code; longer codes are processed first. This means that %tl will be processed before %t. The codes are case-insensitive so %Tl is equivalent to %tL.
 
 Example: `%t the %tg %tr %tc` to print out your target's name, gender, race, and class (i.e., `Ananyria the Female Void Elf Mage`)
 
-## Available Tokens
-### Direct Substituions
+## Substitution Tokens
+### Direct Substitutions
 * `%n` - Your name
 * `%z` - Your current zone
 * `%sz` - Your current sub-zone (or zone if no sub-zone)
@@ -59,7 +59,7 @@ These allow you to modify the formatting of the final text of the substitution. 
 Example: `%zlower` in Dranosh Valley would give you `dranosh valley`
 
 # ArcSpell Inputs & Aliases
-These are inputs & aliases provided by Arcanum for extended dynamic variables. Similar to the tokens above, these are direct replacements.
+These are inputs & aliases provided by Arcanum for extended dynamic variables. Similar to the tokens above, these are direct replacements. However, these are case sensitive, so they need to be typed exact.
 ### General
 * `@input#@` - Substitutes in the value from the ArcSpell's inputs. Replace the # with any number to coincide with the input variable. Inputs can be passed using ARC:CAST/ARC.PHASE:CAST, or using Sparks.
 
