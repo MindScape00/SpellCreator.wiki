@@ -55,3 +55,4 @@ You can suffix those with one of the following to return other pieces of data ab
 These allow you to modify the formatting of the final text of the substitution. These are added after all unit tokens and any suffixes : 
 * low - Converts the string to all lowercase
 * up - Converts the string to all UPPERCASE
+  * Example: `%zlow` in Dranosh Valley would give you `dranosh valley`
