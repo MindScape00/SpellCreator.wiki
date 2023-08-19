@@ -1,9 +1,9 @@
 # Input Substitutions (aka: %t and such, but way more extended).
-These allow you to create dynamic inputs in Arcanum using blizz-like Chat Substitution tags. Most of these tags work exactly like Macro-Talk, a retail AddOn that expands the Chat Substitution tags also. 
+These allow you to create dynamic inputs in Arcanum using blizz-like Chat Substitution tokens. Most of these tokens work exactly like Macro-Talk, a retail AddOn that expands the Chat Substitution system as well. Like-wise, Substitutions are prioritized by the length of the code; longer codes are processed first. This means that %tl will be processed before %t. The codes are case-insensitive so %Tl is equivalent to %tL.
 
 Example: `%t the %tg %tr %tc` to print out your target's name, gender, race, and class (i.e., `Ananyria the Female Void Elf Mage`)
 
-## Available Tags
+## Available Tokens
 ### Direct Substituions
 * %n - Your name
 * %z - Your current zone
@@ -25,9 +25,7 @@ You can suffix those with one of the following to return other pieces of data ab
 * c - Class
 * cl - Unit classification (not localized)
 * g - Gender
-* gl - Gender, lowercase
 * gb - Gender (blank if no gender)
-* gbl - Gender (blank if no gender), lowercase
 * r - Race
 * rb - Race (blank if no race)
 * gu - Guild
@@ -52,3 +50,8 @@ You can suffix those with one of the following to return other pieces of data ab
 * nt - Name with title
 * ut - Title
 * utb - Title (blank if no title)
+
+### Substitution Formatting Modifiers
+These allow you to modify the formatting of the final text of the substitution. These are added after all unit tokens and any suffixes : 
+* low - Converts the string to all lowercase
+* up - Converts the string to all UPPERCASE
