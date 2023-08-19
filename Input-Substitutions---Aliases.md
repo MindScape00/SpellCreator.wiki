@@ -68,3 +68,10 @@ These are inputs & aliases provided by Arcanum for extended dynamic variables. S
 * `@itemName@` - The name of the item.
 * `@itemLink@` - The click-able chat-link of the item.
 * `@itemIcon@` - The inventory icon of the item.
+
+### ArcVars
+* `@var:ARCVAR@` - Substitutes the value of an ArcVar. Replace ARCVAR with that name of the ArcVar you want to use.
+* `@pvar:ARCVAR@` - Substitutes the value of a Phase ArcVar. Replace ARCVAR with that name of the Phase ArcVar you want to use.
+
+### Scripting
+* `%{script}` - Runs the given script and replaces the input with the script results, or blank if nothing is returned from the script. NOTE: This runs IMMEDIATELY, not when the action itself fires. If you want to delay, you'll need to use a proper Macro Script action. 
