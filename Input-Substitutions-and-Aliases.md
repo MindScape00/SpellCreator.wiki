@@ -59,7 +59,7 @@ You can suffix those with one of the following to return other pieces of data ab
 These allow you to modify the formatting of the final text of the substitution. These are added after all unit tokens and any suffixes : 
 * `lower` - Converts the string to all lowercase
 * `upper` - Converts the string to all UPPERCASE
-* `b` - Changes all "<no %s>" replies to blank replies. For example, `%tgu` on a target with no guild replies with "<no guild>", but `%tgub` will just return blank.
+* `b` - Changes all "<no %s>" results to blank. For example, `%tgu` on a target with no guild will result in "<no guild>", but `%tgub` will just return blank.
 
 Example: `%zlower` in Dranosh Valley would give you `dranosh valley`
 
