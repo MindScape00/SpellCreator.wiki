@@ -33,11 +33,8 @@ You can suffix those with one of the following to return other pieces of data ab
 * `c` - Class
 * `cl` - Unit classification (not localized)
 * `g` - Gender
-* `gb` - Gender (blank if no gender)
 * `r` - Race
-* `rb` - Race (blank if no race)
 * `gu` - Guild
-* `gub` - Guild (blank if no guild)
 * `rm` - Realm (works with other realms, in a dungeon for instance)
 * `h` - Health
 * `hm` - Max Health
@@ -46,23 +43,18 @@ You can suffix those with one of the following to return other pieces of data ab
 * `pw` - Power - Depending on the unit power, can be mana, focus, energy and so on
 * `pwm` - Max Power
 * `pwa` - Power out of Max Power (XX/XX)
-* `pwb` - Power (blank if no power) (XX/XX)
 * `pwp` - Power percentage
-* `pwpb` - Power percentage (blank if no mana)
 * `pwt` - Power Type (Mana, Focus, Energy, Rage, etc)
-* `pwtb` - Power Type (Mana, Focus, Energy, Rage, etc) (blank if no power)
 * `ic` - Raid icon
-* `icb` - Raid icon (blank if no icon)
 * `gn` - Raid group number - Only if target is in the same raid as you, or you are in a raid
-* `gnb` - Raid group number (blank if no raid group)
 * `nt` - Name with title
 * `ut` - Title
-* `utb` - Title (blank if no title)
 
 ### Substitution Formatting Modifiers
 These allow you to modify the formatting of the final text of the substitution. These are added after all unit tokens and any suffixes : 
 * `lower` - Converts the string to all lowercase
 * `upper` - Converts the string to all UPPERCASE
+* `b` - Changes all "<no %s>" replies to blank replies. For example, `%tgu` on a target with no guild replies with "<no guild>", but `%tgub` will just return blank.
 
 Example: `%zlower` in Dranosh Valley would give you `dranosh valley`
 
