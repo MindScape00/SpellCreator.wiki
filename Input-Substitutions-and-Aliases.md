@@ -49,6 +49,11 @@ You can suffix those with one of the following to return other pieces of data ab
 * `gn` - Raid group number - Only if target is in the same raid as you, or you are in a raid
 * `nt` - Name with title
 * `ut` - Title
+* `rpn` - TRP3 RP Full Name (Fallback: Unit/Character Name)
+* `rpnf` - TRP3 RP First Name (Fallback: Unit/Character Name)
+* `rpnl` - TRP3 RP Last Name (Fallback: Unit/Character Name)
+* `rpr` - TRP3 RP Race (Fallback: Unit/Character Race)
+* `rpc` - TRP3 RP Class (Fallback: Unit/Character Class)
 
 ### Substitution Formatting Modifiers
 These allow you to modify the formatting of the final text of the substitution. These are added after all unit tokens and any suffixes : 
