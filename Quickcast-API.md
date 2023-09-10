@@ -1,0 +1,128 @@
+This is technically part of the ARC Extended API. Notating here for now.
+
+### Find Book (AKA: Get Book)
+Finds a Quickcast Book by name. Returns the first match found, if there's multiple.
+
+#### Syntax
+`ARC.XAPI.Quickcast.FindBook(name)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| name | string | The name of the book to find |
+
+| Return | Type | Description |
+| ------ | ---- | ----------- |
+| QuickcastBook | Frame Object | The actual Quickcast Book Frame/Object. You can call it's internal functions directly from it. |
+
+#### Example
+`ARC.XAPI.Quickcast.FindBook("My Quickcast Book 1")`
+
+***
+
+### New Book (AKA: Create Book)
+Creates a new Quickcast Book with the name provided, and optional the default style to use for it. New books always start with one blank page already added.
+
+#### Syntax
+`newBook, newPage = ARC.XAPI.Quickcast.NewBook(name, style)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| name | string | The name of the book to create |
+| style | string | The name of the style to use. This uses internal names. |
+
+| Return | Type | Description |
+| ------ | ---- | ----------- |
+| QuickcastBook | Frame Object | The actual Quickcast Book Frame/Object. You can call it's internal functions directly from it. |
+| QuickcastPage | Frame Object | The actual Quickcast Page Frame/Object. You can call it's internal functions directly from it. |
+
+#### Example
+`local newBook, newPage = ARC.XAPI.Quickcast.NewBook("Fire Spells", "RED")`
+
+***
+
+### Get Page from Book
+Gets a page from a book, based on it's page number (index).
+
+#### Syntax
+`page = ARC.XAPI.Quickcast.GetPage(book, index)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| book | QuickcastBook (Object) or string | The actual QuickcastBook object, or the name of the book to find & use a book by name. |
+| index | integer | The page number / index of the page to get. |
+
+| Return | Type | Description |
+| ------ | ---- | ----------- |
+| QuickcastPage | Frame Object | The actual Quickcast Page Frame/Object. You can call it's internal functions directly from it. |
+
+#### Example
+`local secondPage = ARC.XAPI.Quickcast.GetPage("Fire Spells", 2)`
+
+***
+
+### Add New Page to Book
+Adds a new page to a Quickcast Book.
+
+#### Syntax
+`page, index = ARC.XAPI.Quickcast.NewPage(book, spells, profile)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| book | QuickcastBook (Object) or string | The actual QuickcastBook object, or the name of the book to find & use a book by name. |
+| spells | array or nil | An array of commID's that should be in the page by default. Can be set as nil to skip if planning to use a profile name / dynamic page instead. |
+| profile | string or nil / optional | The profile to use, if it should be a dynamic page. Leave blank if you want to use spells added manually (aka: static/normal page). Setting this will over-ride any spells added manually and just use the spells from the profile name. |
+
+| Return | Type | Description |
+| ------ | ---- | ----------- |
+| QuickcastPage | Frame Object | The new Quickcast Page Frame/Object. You can call it's internal functions directly from it. |
+| index | integer | The page number / index it was added at inside the book. |
+
+#### Example
+`local newPage, newPageIndex = ARC.XAPI.Quickcast.NewPage("Fire Spells", {"myCoolSpell1", "anotherCoolSpell2"})`
+`local newPage, newPageIndex = ARC.XAPI.Quickcast.NewPage("Fire Spells", nil, "Fire Spells Profile")`
+
+***
+
+### Set Book Style
+Set/Change a book's style.
+
+#### Syntax
+`ARC.XAPI.Quickcast.SetBookStyle(book, styleName)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| book | QuickcastBook (Object) or string | The actual QuickcastBook object, or the name of the book to find & use a book by name. |
+| style name | string | The name of the style to use. Internal names only. |
+
+#### Example
+`ARC.XAPI.Quickcast.SetBookStyle("Fire Spells", "PRISMATIC")`
+
+***
+
+### Go to Page in Book
+Changes a book's current shown page to another page number/index.
+
+#### Syntax
+`ARC.XAPI.Quickcast.GotoPage(book, pageNumber)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| book | QuickcastBook (Object) or string | The actual QuickcastBook object, or the name of the book to find & use a book by name. |
+| page number | integer | The page number / index to set as the book's currently selected page. |
+
+#### Example
+`ARC.XAPI.Quickcast.GotoPage("Fire Spells", 2)`
+
+***
