@@ -1,5 +1,7 @@
 This is technically part of the ARC Extended API. Notating here for now.
 
+## Quickcast API Functions
+
 ### Find Book (AKA: Get Book)
 Finds a Quickcast Book by name. Returns the first match found, if there's multiple.
 
@@ -126,3 +128,34 @@ Changes a book's current shown page to another page number/index.
 `ARC.XAPI.Quickcast.GotoPage("Fire Spells", 2)`
 
 ***
+
+## QuickcastBook & QuickcastPage internal functions:
+
+### QuickcastBook
+
+| Function | Description | Input | Returns |
+| -------- | ----------- | ----- | ------- |
+| book:GetCurrentPageNumber() | Get's the currently selected page's index | none | page number (integer) |
+| book:GetCurrentPage() | Get's the currently selected page's Frame Object | none | Quickcast Page (Frame Object) |
+| book:GetPageByIndex(index) | Get's a page's object from index | index (integer)| Quickcast Page (Frame Object) |
+| book:GoToPageNumber(number) | Change book's selected page | number (integer) | none |
+| book:GoToPage(page) | Changes book's selected page, by page | Quickcast Page (Frame Object) | none |
+| book:GoToFirstPage() | Get's the currently selected page's index | none | page number (integer) |
+| book:GoToLastPage() | Get's the currently selected page's index | none | page number (integer) |
+| book:PreviousPage() | Get's the currently selected page's index | none | page number (integer) |
+| book:NextPage() | Get's the currently selected page's index | none | page number (integer) |
+| book:GetNumPages() | Get's the currently selected page's index | none | page number (integer) |
+| book:GetStyle() | Get's the currently selected page's index | none | page number (integer) |
+
+### Quickcast Page
+
+| Function | Description | Input | Returns |
+| -------- | ----------- | ----- | ------- |
+| page:GetNumSpells() | Gets a count of how many spells are saved to the page. | none | number of spells assigned on this page (integer) |
+| page:GetSpells() | Gets an array of all spells currently saved to the page. | none | Array of Spell CommIDs |
+| page:ReorderSpell(currentIndex, newIndex) | Changes where a spell is in the order or spells. | currentIndex (integer), newIndex (integer) | page number (integer) |
+| page:AddSpell(commID) | Adds a spell by CommID to the page. | commID (string) | none/nil |
+| page:RemoveSpell(commID) | Removes a spell by CommID from the page. | none | CommID (integer) |
+| page:GetProfile() | Get's the currently selected page's profile name | nil | Profile Name (sring) |
+| page:SetProfile(name) | Sets the page to have & use a Profile for a Dynamic Page | profileName (string) | nil |
+    
