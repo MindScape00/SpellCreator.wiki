@@ -154,8 +154,8 @@ Changes a book's current shown page to another page number/index.
 | page:GetNumSpells() | Gets a count of how many spells are saved to the page. | none | number of spells assigned on this page (integer) |
 | page:GetSpells() | Gets an array of all spells currently saved to the page. | none | Array of Spell CommIDs |
 | page:ReorderSpell(currentIndex, newIndex) | Changes where a spell is in the order or spells. | currentIndex (integer), newIndex (integer) | page number (integer) |
-| page:AddSpell(commID) | Adds a spell by CommID to the page. | commID (string) | none/nil |
-| page:RemoveSpell(commID) | Removes a spell by CommID from the page. | none | CommID (integer) |
+| page:AddSpell(commID) | Adds a spell by CommID to the page. | commID (string) | none |
+| page:RemoveSpell(commID) | Removes a spell by CommID from the page. | commID (string) | none |
 | page:GetProfile() | Get's the currently selected page's profile name | nil | Profile Name (sring) |
 | page:SetProfile(name) | Sets the page to have & use a Profile for a Dynamic Page | profileName (string) | nil |
     
