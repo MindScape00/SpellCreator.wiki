@@ -156,6 +156,6 @@ Changes a book's current shown page to another page number/index.
 | page:ReorderSpell(currentIndex, newIndex) | Changes where a spell is in the order or spells. | currentIndex (integer), newIndex (integer) | page number (integer) |
 | page:AddSpell(commID) | Adds a spell by CommID to the page. | commID (string) | none |
 | page:RemoveSpell(commID) | Removes a spell by CommID from the page. | commID (string) | none |
-| page:GetProfile() | Get's the currently selected page's profile name | nil | Profile Name (sring) |
-| page:SetProfile(name) | Sets the page to have & use a Profile for a Dynamic Page - Set to nil to change it to a static page. | profileName (string) or nil | nil |
+| page:GetProfile() | Get's the currently selected page's profile name | none | Profile Name (sring) |
+| page:SetProfile(name) | Sets the page to have & use a Profile for a Dynamic Page - Set to nil to change it to a static page. | profileName (string) or nil | none |
     
