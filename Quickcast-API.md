@@ -139,13 +139,13 @@ Changes a book's current shown page to another page number/index.
 | book:GetCurrentPage() | Get's the currently selected page's Frame Object | none | Quickcast Page (Frame Object) |
 | book:GetPageByIndex(index) | Get's a page's object from index | index (integer)| Quickcast Page (Frame Object) |
 | book:GoToPageNumber(number) | Change book's selected page | number (integer) | none |
-| book:GoToPage(page) | Changes book's selected page, by page | Quickcast Page (Frame Object) | none |
-| book:GoToFirstPage() | Get's the currently selected page's index | none | page number (integer) |
-| book:GoToLastPage() | Get's the currently selected page's index | none | page number (integer) |
-| book:PreviousPage() | Get's the currently selected page's index | none | page number (integer) |
-| book:NextPage() | Get's the currently selected page's index | none | page number (integer) |
-| book:GetNumPages() | Get's the currently selected page's index | none | page number (integer) |
-| book:GetStyle() | Get's the currently selected page's index | none | page number (integer) |
+| book:GoToPage(page) | Changes book's selected page, by page object | Quickcast Page (Frame Object) | none |
+| book:GoToFirstPage() | Change the book's selected page to the first page | none | none |
+| book:GoToLastPage() | Change the book's selected page to the last page | none | none |
+| book:PreviousPage() | Change the book's selected page to the previous page | none | none |
+| book:NextPage() | Change the book's selected page to the next page | none | none |
+| book:GetNumPages() | Gets the number of pages in the book | none | number of pages (number) |
+| book:GetStyle() | Get's the currently selected page's index | none | style index (number) |
 
 ### Quickcast Page
 
@@ -157,5 +157,5 @@ Changes a book's current shown page to another page number/index.
 | page:AddSpell(commID) | Adds a spell by CommID to the page. | commID (string) | none |
 | page:RemoveSpell(commID) | Removes a spell by CommID from the page. | commID (string) | none |
 | page:GetProfile() | Get's the currently selected page's profile name | nil | Profile Name (sring) |
-| page:SetProfile(name) | Sets the page to have & use a Profile for a Dynamic Page | profileName (string) | nil |
+| page:SetProfile(name) | Sets the page to have & use a Profile for a Dynamic Page - Set to nil to change it to a static page. | profileName (string) or nil | nil |
     
