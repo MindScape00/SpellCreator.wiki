@@ -125,7 +125,8 @@ Takes a list of arguments and returns a random one.
 Takes a pool of random, weighted arguments, and returns one randomly, based on the weighting. Total chance is a divisor of the total number of the weighting.
 
 #### Syntax
-`ARC:RANDW(arg1, arg2, ...)`
+`ARC:RANDW(argPool)`
+`ARC:RANDW({ {arg1_weight, arg1_val}, {arg2_weight, arg2_val}, … })`
 
 #### Parameters
 
