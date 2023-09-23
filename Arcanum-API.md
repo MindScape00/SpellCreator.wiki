@@ -126,6 +126,7 @@ Takes a pool of random, weighted arguments, and returns one randomly, based on t
 
 #### Syntax
 `ARC:RANDW(argPool)`
+
 `ARC:RANDW({ {arg1_weight, arg1_val}, {arg2_weight, arg2_val}, … })`
 
 #### Parameters
