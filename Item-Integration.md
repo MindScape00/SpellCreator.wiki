@@ -21,6 +21,10 @@ Connected items will have a custom 'Use:' text added to their tooltip, based on 
     * pcast -> Casts an ArcSpell from the Phase Vault by the commID given
     * save -> Saves the ArcSpell from the Phae Vault to your Personal Vault, by the commID given
     * copy -> Shows a pop-up dialog to copy the text given
+    * eat -> Performs a pre-set generic food-in-hand & eat anim spell, and removes one copy of that item. Does not need the _del extension tag, it is done automatically to mirror consumable items.
+    * drink -> Performs a pre-set generic drink-in-hand & drink anim spell, and removes one copy of that item. Does not need the _del extension tag, it is done automatically to mirror consumable items.
+    * consume -> Performs a pre-set generic eat/drink anim spell (but doesn't put anything in your hand), and removes one copy of that item. Does not need the _del extension tag, it is done automatically to mirror consumable items.
+    * togaura -> Toggles the given aura by spell ID, applying it if not already on, or removing it if you already have that aura.
   * You may also specify an extension tag to trigger specific extra effects if the action succeeds. These are added as additional _xtag's after the main ArcTag.
     * Currently, there's only one supported xtag: 
     * _del -> delete that item on successful use. This mimics the idea of making an item consumable. See the examples below for one potential use!
