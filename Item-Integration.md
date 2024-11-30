@@ -11,7 +11,8 @@ Connected items will have a custom 'Use:' text added to their tooltip, based on 
 ## ArcTag -> Item Forge Descriptions
 
 * Forged items can have ArcTags set in their description in order to trigger custom Use actions.
-  * Unlike ArcSpell Item connections, these do NOT generate automatic Use: text for the tooltip, and you should do your best to describe it in the item description directly.
+  * Unlike ArcSpell Item connections, these do NOT generate automatic 'Use:' text for the tooltip, and you should do your best to describe it in the item description directly.
+  * Alternatively, as of SL, you can now add text AFTER an ArcTag in an item description and it will be interpreted to be used as the 'Use:' text. For example: "<arc_cast:commID>Cast Something Cool!" would show a 'Use: Cast Something Cool!' in the item's tooltip instead of having it in the description directly.
   * Items will however have an indicator (ArcCast) added to their tooltip to let you know that it has an ArcTag attached. Holding SHIFT or CTRL when the tooltip is visible will allow you to preview the script attached to the item.
   * Available ArcTags for Items: (format: <arc_tag:command/text>)
     * cmd -> Runs the server command given (Example command/text: gps for 5)
