@@ -20,10 +20,33 @@ Get / Retrieve a Value:
 
 #### Example
 `ARC:SET("torchEnabled", "yes")`
+
 `if ARC:GET("torchEnabled") == "yes" then ARC:CAST("disable disableTorch") else ARC:CAST("enableTorch") end`
 
 ## Phase
-todo
+Phase ArcVars are saved FOR THAT PLAYER ONLY, in the current phase. They are not saved to everyone in the phase. Data saved into Phase ArcVars are saved between sessions. 
+
+This system is designed for saving data for a specific player in the current phase, I.e., phase quest progress.
+
+#### Syntax
+Set a Value:
+`ARC.PHASE:SET(name, value)`
+
+Get / Retrieve a Value:
+`ARC.PHASE:GET(name)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| name | string | the name of the value, for retrieving or changing it later |
+| value | string/any | the value |
+
+#### Example
+`ARC.PHASE:SET("MyCoolQuestStage", "1")`
+
+`ARC.PHASE:GET("MyCoolQuestStage")`
+
 
 # Utilities
 
