@@ -1,7 +1,26 @@
 # ArcVars
+ArcVars are a system to store data between ArcSpells & scripts in a clean, easily accessible way. There are two types of ArcVars...
 
 ## Personal
-todo
+Personal ArcVars are stored for the current session only, and are stored directly by the value name provided. These are primarily for storing the "state" of a spell, I.e., a toggle. 
+
+#### Syntax
+Set a Value:
+`ARC:SET(name, value)`
+
+Get / Retrieve a Value:
+`ARC:GET(name)`
+
+#### Parameters
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| name | string | the name of the value, for retrieving or changing it later |
+| value | string/any | the value |
+
+#### Example
+`ARC:SET("torchEnabled", "yes")`
+`if ARC:GET("torchEnabled") == "yes" then ARC:CAST("disable disableTorch") else ARC:CAST("enableTorch") end`
 
 ## Phase
 todo
