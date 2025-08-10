@@ -27,14 +27,14 @@ Limitations:
 The Spark Requirement Script:
 
 ```lua
-if tonumber(ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))) >= 1 then return true else return false end
+if tonumber(ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc))) >= 1 then return true else return false end
 ```
 
 The Actions to include in the ArcSpell used by the Spark:
 > * Action: Macro Script
 > * Input: 
 ```lua
-ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)
+ARC.PHASE:SET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc))+1) or 1)
 ```
 </details>
 
@@ -63,7 +63,7 @@ The actions to create this - All of these are done in the ArcSpell being used by
 > > * Action: Macro Script
 > > * Input: 
 ```lua
-ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc))+1) or 1)
+ARC.PHASE:SET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc), ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc)) and (ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc))+1) or 1)
 ```
 
 > * Action 2
@@ -71,7 +71,7 @@ ARC.PHASE:SET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc), AR
 > > * Action: Macro Script
 > > * Input: 
 ```lua
-if ARC.PHASE:GET("Spark"..table.concat(SCForgePhaseCastPopup.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), SCForgePhaseCastPopup.button.index) end
+if ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc)) == 3 then ARC.XAPI.sparks.removeTriggerFromPhaseDataByMapAndIndex(select(4, UnitPosition("player")), ArcanumSparkPopupFrame.button.index) end
 ```
 </details>
 
