@@ -24,7 +24,7 @@ Limitations:
 * Only hidden for a person after they use the number of uses.
 * Can only be called when the Spark is visible & active (but that shouldn't be any issue).
 
-The Spark Requirement Script:
+The Spark Requirement Script (Add Conditions -> Macro Script type condition):
 
 ```lua
 if tonumber(ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc))) >= 1 then return true else return false end
