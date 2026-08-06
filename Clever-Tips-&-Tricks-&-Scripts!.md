@@ -27,7 +27,7 @@ Limitations:
 The Spark Requirement Script (Add Conditions -> Macro Script type condition):
 
 ```lua
-if tonumber(ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc))) >= 1 then return true else return false end
+if tonumber(ARC.PHASE:GET("Spark"..table.concat(ArcanumSparkPopupFrame.button.cdData.loc)) or 0) >= 1 then return false else return true end
 ```
 
 The Actions to include in the ArcSpell used by the Spark:
